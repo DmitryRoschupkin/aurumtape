@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    color: white;
+    font-family: 'Futura', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+@font-face {
+    font-family: 'Futura', sans-serif;
+    src: url('../public/fonts/FuturaSuperXP-Regular.otf');
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: 'Futura', sans-serif;
+    src: url('../public/fonts/FuturaSuperXP-Bold.otf');
+    font-weight: bold;
+}
+
+.hero {
+    width: 100%;
+    padding-top: 50px;
+    padding-left: 50px;
+    margin-bottom: 20px;
+}
+
+.hero__logo {
+    text-transform: uppercase;
+    color: #ffefcc;
+    letter-spacing: .5rem;
+    font-size: 1.3rem;
+}
+
+.hero__subtitle {
+    letter-spacing: .15rem;
+    font-size: 1.3rem;
+}
+
+.hero__subtitle span{
+    color: #ffefcc;
+    text-transform: uppercase;
+    transform: scale(1.05);
+    text-shadow: 0 0 15px #ffefcc;
+}
+
+.description {
+    padding-left: 50px;
+    letter-spacing: .15rem;
+    margin-bottom: 50px;
+}
+
+.developer {
+    padding-left: 50px;
+    margin-bottom: 50px;
+    letter-spacing: .1rem;
+}
+
+.developer h2 {
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: #ffefcc;
+}
+
+.plans {
+    padding: 0 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+.plans h2 {
+    color: #ffefcc;
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: .2rem;
+    align-self: center;
+    margin-bottom: 30px;
+}
+
+.plans_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 50px;
+}
+
+.plans_card {
+    max-width: 300px;
+}
+
+.plans_card h3 {
+    color: #ffefcc;
+    margin-bottom: 1rem;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    padding: 30px 0 20px;
+    background: #151411;
+    border-top: 1px solid #3f3b33;
+}
+
+.footer a {
+    color: #ffefcc;
+    text-decoration: none;
+    transition: .2s transform, .2s text-shadow;
+}
+
+#footerAurumLink {
+    text-shadow: 0 0 5px #ffefcc;
+    letter-spacing: .15rem;
+}
+
+.footer a:hover {
+    transform: scaleX(1.05);
+    text-shadow: 0 0 15px #ffefcc;
+}

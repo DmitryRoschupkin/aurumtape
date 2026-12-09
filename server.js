@@ -30,7 +30,7 @@ const server = http.createServer((req, res) => {
         case '/home':
             serveFile(res, path.join(__dirname, 'views', 'index.html'), 'text/html');
             break;
-        case 'about':
+        case '/about':
             serveFile(res, path.join(__dirname, 'views', 'about.html'), 'text/html');
             break;
         case '/contact':
@@ -39,6 +39,7 @@ const server = http.createServer((req, res) => {
         case '/style.css':
         case '/public/style.css':
             serveFile(res, path.join(__dirname, 'public', 'style.css'), 'text/css');
+            break;
         default:
             serveFile(res, path.join(__dirname, 'views', '404.html'), 'text/html', 404);
             break;
