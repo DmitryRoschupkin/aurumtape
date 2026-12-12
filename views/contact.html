@@ -2,11 +2,69 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Contact us</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurum Tape</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="/public/style.css">
+    <link rel="icon" href="/icons/at_favicon.png" type="image/png">
 </head>
 <body>
-    <div>
-        <h1>Contact us</h1>
+    <nav class="navbar navbar-expand-lg fixed-top" data-bs-theme="dark">
+        <a href="/" class="navbar-brand text-uppercase">Aurum Tape</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto fw-bold align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="/">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/about">About Us</a>
+                </li>
+                <li class="nav-item active">
+                    <a class="nav-link" href="/contact" aria-current="page">Contacts</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div class="contact">
+        <div class="contact__title">
+            <h1>Contact us</h1>
+        </div>
+        <div class="contact-links__grid">
+            <div class="contact-links__card">
+                <div class="contact-links__card-img">
+                    <img src="/public/icons/email.png" alt="Email">
+                </div>
+                <div class="contact-links__card-link">
+                    <a href="mailto:dmitrii.roshupkin@gmail.com" target="_blank">Email</a>
+                </div>
+            </div>
+            <div class="contact-links__card">
+                <div class="contact-links__card-img">
+                    <img src="/public/icons/github.png" alt="My GitHub">
+                </div>
+                <div class="contact-links__card-link">
+                    <a href="https://github.com/DmitryRoschupkin" target="_blank">My GitHub</a>
+                </div>
+            </div>
+            <div class="contact-links__card">
+                <div class="contact-links__card-img">
+                    <img src="/public/icons/github.png" alt="Project GitHub Repo">
+                </div>
+                <div class="contact-links__card-link">
+                    <a href="https://github.com/DmitryRoschupkin/aurumtape" target="_blank">Project GitHub Repo</a>
+                </div>
+            </div>
+        </div>
     </div>
+    <footer class="footer">
+        <a href="https://dmitryroschupkin.github.io/aurumrecords/" id="footerAurumLink" target="_blank">AURUM RECORDS&trade;</a>
+        <a href="https://portfolio.dmitrii-roshupkin.workers.dev/" target="_blank">&copy; Dmitriy Rochshupkin, 2026</a>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
