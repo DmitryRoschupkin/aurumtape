@@ -162,6 +162,10 @@ body {
     text-shadow: 0 0 5px #ffefcc;
 }
 
+.about__author span{
+    font-size: 1.4rem;
+}
+
 .contact {
     display: flex;
     flex-direction: column;
