@@ -1,0 +1,128 @@
+{
+  "info": {
+    "name": "assignment3",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Get API Info",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/info"
+      }
+    },
+    {
+      "name": "Get All Genres",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/genres"
+      }
+    },
+    {
+      "name": "Create Beat (Valid)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Qosshynskiy Sound\",\n  \"bpm\": 140,\n  \"musical_key\": \"Bb\",\n  \"price\": 29.99,\n  \"is_free\": false,\n  \"producer_id\": 1,\n  \"genre_id\": 1\n}"
+        },
+        "url": "{{baseUrl}}/api/beats"
+      }
+    },
+    {
+      "name": "Create Beat (Missing Fields - 400)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Incomplete Beat\"\n}"
+        },
+        "url": "{{baseUrl}}/api/beats"
+      }
+    },
+    {
+      "name": "Get All Beats",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/beats"
+      }
+    },
+    {
+      "name": "Get Beat By ID",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/beats/2"
+      }
+    },
+    {
+      "name": "Get Beat (Invalid ID - 400)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/beats/abc"
+      }
+    },
+    {
+      "name": "Get Beat (Not Found - 404)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/beats/9999"
+      }
+    },
+    {
+      "name": "Update Beat",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Qosshynskiy Sound (Remastered)\",\n  \"bpm\": 120,\n  \"musical_key\": \"Bb\",\n  \"price\": 0,\n  \"is_free\": true,\n  \"genre_id\": 3\n}"
+        },
+        "url": "{{baseUrl}}/api/beats/1"
+      }
+    },
+    {
+      "name": "Delete Beat",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/beats/1"
+      }
+    },
+    {
+      "name": "Get External API",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/external?term=phonk"
+      }
+    },
+    {
+      "name": "Unknown API Route (404)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/unknown"
+      }
+    }
+  ]
+}
